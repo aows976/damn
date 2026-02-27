@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Friends Cleverness &amp; Stupidity Rank</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Friends Rank: Clever vs Stupid</h1>
+        <p>Click on a rank to reveal the friends. <a href="contact.html" class="nav-link">Take the Clever Test</a></p>
+    </header>
+    <main>
+        <ul class="rank-list">
+            <!-- order: 1 most stupid through 5 most clever -->
+            <li class="rank-item" data-rank="1" data-label="Most Stupid Ever">
+                <div class="rank-label">Rank 1: Most Stupid Ever</div>
+                <ul class="friends-list" id="rank-1"></ul>
+            </li>
+            <li class="rank-item" data-rank="2" data-label="Pretty Stupid">
+                <div class="rank-label">Rank 2: Pretty Stupid</div>
+                <ul class="friends-list" id="rank-2"></ul>
+            </li>
+            <li class="rank-item" data-rank="3" data-label="Average">
+                <div class="rank-label">Rank 3: Average</div>
+                <ul class="friends-list" id="rank-3"></ul>
+            </li>
+            <li class="rank-item" data-rank="4" data-label="Pretty Clever">
+                <div class="rank-label">Rank 4: Pretty Clever</div>
+                <ul class="friends-list" id="rank-4"></ul>
+            </li>
+            <li class="rank-item" data-rank="5" data-label="Most Clever">
+                <div class="rank-label">Rank 5: Most Clever</div>
+                <ul class="friends-list" id="rank-5"></ul>
+            </li>
+        </ul>
+        <div class="add-friend">
+            <input type="text" id="friend-name" placeholder="Enter friend's name">
+            <select id="friend-rank">
+                <option value="1">Most Stupid Ever</option>
+                <option value="2">Pretty Stupid</option>
+                <option value="3">Average</option>
+                <option value="4">Pretty Clever</option>
+                <option value="5">Most Clever</option>
+            </select>
+            <button onclick="addFriend()">Add Friend</button>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
